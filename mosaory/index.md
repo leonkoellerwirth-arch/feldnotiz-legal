@@ -1,5 +1,6 @@
 ---
 title: "Datenschutzerklärung: Mosaory"
+layout: mosaory
 ---
 
 # Datenschutzerklärung: Mosaory
@@ -12,8 +13,8 @@ Mosaory zeigt keine Werbung und verfolgt dich nicht. Die Level 1 bis 3 spielst d
 
 ## 1. Verantwortlicher
 
-Leon Köllerwirth
-Paracelsusweg 5, 33689 Bielefeld, Deutschland
+Leon Köllerwirth<br>
+Paracelsusweg 5, 33689 Bielefeld, Deutschland<br>
 mhlihel@gmail.com
 
 ## 2. Welche Daten wir verarbeiten
