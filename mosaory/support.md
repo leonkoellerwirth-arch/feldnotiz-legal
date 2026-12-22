@@ -1,5 +1,6 @@
 ---
 title: "Support: Mosaory"
+layout: mosaory
 ---
 
 # Support: Mosaory
